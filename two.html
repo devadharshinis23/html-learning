@@ -1,0 +1,11 @@
+<button onclick="add_word()">Add Hello</button>
+<div id ="result"></div>
+
+<script>
+    var result = document.getElementById("result");
+    function add_word() {
+        var listitem = document.createElement("h1");
+        listitem.textContent = "Hello";
+        result.append(listitem);
+    }
+</script>    
